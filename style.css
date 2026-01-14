@@ -1,0 +1,113 @@
+*{
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#1995AD, #A1D6E2, #F1F1F2
+
+);
+}
+
+/* MODE SELECTION */
+.mode-box{
+    background:white;
+    padding:30px;
+    border-radius:18px;
+    text-align:center;
+    box-shadow:0 15px 30px rgba(0,0,0,0.2);
+}
+
+.mode-box h2{
+    margin-bottom:20px;
+}
+
+.mode-box button{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:none;
+    border-radius:10px;
+    background:#1995AD;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.mode-box button:hover{
+    background:#2ca3bb;
+}
+
+/* GAME */
+.game-container{
+    background:white;
+    padding:25px;
+    border-radius:18px;
+    text-align:center;
+    box-shadow:0 15px 30px rgba(0,0,0,0.2);
+}
+
+.hidden{
+    display:none;
+}
+
+.status{
+    margin:15px 0;
+    font-size:18px;
+    font-weight:600;
+}
+
+.board{
+    display:grid;
+    grid-template-columns:repeat(3,100px);
+    gap:10px;
+    justify-content:center;
+    margin:20px 0;
+}
+
+.cell{
+    height:100px;
+    background:#d2e5f3;
+    border-radius:12px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:42px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+/* PLAYER COLORS */
+.cell.X{
+    color:#ff595e;   /* Player X */
+}
+
+.cell.O{
+    color:#1982c4;   /* Player O */
+}
+
+/* BUTTONS */
+#backBtn{
+    padding:8px 16px;
+    margin-right:10px;
+    border:none;
+    border-radius:10px;
+    background:#1995AD;
+    color: white;
+    cursor:pointer;
+    font-size:14px;
+}
+
+#restartBtn{
+    padding:8px 16px;
+    border:none;
+    border-radius:10px;
+    background:#1995AD;
+    color:white;
+    cursor:pointer;
+}
